@@ -7,23 +7,23 @@ In this conceptualization there are two poles of a circle. The top one represent
 
 ## Common Trade-offs
 
-### Abstraction - Figuration
+### 1. Abstraction - Figuration
 A highly figurative visual describes the phenomenon using physical representations of the phenomena, such as photographs or drawings. As the representations become less real and more conceptual, the emphasis shifts from figuration to abstraction. 
 
-### Functionality - Decoration
+### 2. Functionality - Decoration
 A completely functional graphic has no embellishments and is closer to a direct representation of the data. While a heavily decorated graphic has more artistic embellishments. 
 
-### Density - Lightness
+### 3. Density - Lightness
 Relates to the amount of information being shown. For example, the figure below
 ![Density-Lightness](https://d3c33hcgiwev3.cloudfront.net/imageAssetProxy.v1/yrEtYvhQEeaREQ7irMqVoA_d1febf73a4214d9ee45b0f2ba281eb60_WP1-Fig13-_1_.jpg?expiry=1500508800000&hmac=7Jqb8EzWry_gV-6ejdlk78s33UKyit8KwdcYPeR4atQ)
 This figure above is considered above to be fairly densed.
 
-### Multidimensional - Unidimensional
+### 4. Multidimensional - Unidimensional
 A multidimensional graphic describes a phenomena as a whole and invites the viewer to explore many different aspects of the phenomena. A unidimensional graphic instead focuses on a single or a few items and explores them in one or more ways.
 
-### Originality - Familiarity
+### 5. Originality - Familiarity
 
-![Napoleon's March](https://d3c33hcgiwev3.cloudfront.net/imageAssetProxy.v1/9E5AtfhQEea3FxIaEbBXjA_29f5566e57d968f511a4dc184a11d920_Minard-_1_.png?expiry=1500508800000&hmac=58igWgs5SChxni_RSxI4b2YSyVjafNlIGXBQEur4X-c)
+![Napoleon's March](https://d3c33hcgiwev3.cloudfront.net/imageAssetProxy.v1/9E5AtfhQEea3FxIaEbBXjA_29f5566e57d968f511a4dc184a11d920_Minard-_1_.png)
 
 
 
