@@ -15,7 +15,7 @@ A completely functional graphic has no embellishments and is closer to a direct 
 
 ### 3. Density - Lightness
 Relates to the amount of information being shown. For example, the figure below
-![Density-Lightness](https://d3c33hcgiwev3.cloudfront.net/imageAssetProxy.v1/yrEtYvhQEeaREQ7irMqVoA_d1febf73a4214d9ee45b0f2ba281eb60_WP1-Fig13-_1_.jpg?expiry=1500508800000&hmac=7Jqb8EzWry_gV-6ejdlk78s33UKyit8KwdcYPeR4atQ)
+![Density-Lightness](https://github.com/sumitkant/UoM_C2_Applied_Plotting_Charting_DataRep/blob/master/Week%201/Dense%20graphic.jpg)
 This figure above is considered above to be fairly densed.
 
 ### 4. Multidimensional - Unidimensional
@@ -23,7 +23,10 @@ A multidimensional graphic describes a phenomena as a whole and invites the view
 
 ### 5. Originality - Familiarity
 
-![Napoleon's March](https://d3c33hcgiwev3.cloudfront.net/imageAssetProxy.v1/9E5AtfhQEea3FxIaEbBXjA_29f5566e57d968f511a4dc184a11d920_Minard-_1_.png)
+For example, the graph below describes Napoleon's march into Russia in 1812. There are five different kinds of information being visualize in this graphic.
+![Napoleon's March](https://github.com/sumitkant/UoM_C2_Applied_Plotting_Charting_DataRep/blob/master/Week%201/napoleonMarch.png)
+
+First there are elements of geography showing us the various rivers in towns along the way. The width of the tan upper bar represents the size of Napoleon's army, and you can see it shrinks from the beginning of the campaign from 422,000 to only 100,000 once the French reach Moscow. The lower black bar shows Napoleon's retreat from Russia, and there are various points along it which are mapped to dates and temperatures in Celsius. We see the bar thins dramatically as the army shrinks in size. So, the five variables are location, direction, temperature, army size and dates. 
 
 
 
