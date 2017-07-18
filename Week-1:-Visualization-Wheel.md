@@ -1,11 +1,10 @@
-# 1. Visualization Wheel
 In his book, the Functional Art, Alberto Cairo provides a tool for thinking about design trade-offs when building information graphics, and he calls this tool the Visualization Wheel. 
 
 ![Viz Wheel](http://pro2.unibz.it/projects/blogs/visualjournalism_ws1213/wp-content/uploads/2012/10/Schermata-10-2456222-alle-11.56.04.png)
 
 In this conceptualization there are two poles of a circle. The top one represents highly complex data which informs at a deep level. While the bottom provides easier access to data but only informs in a shallow manner. Inside the circle are dimensions which describe tradeoffs between two approaches.
 
-## 1.1 Common Trade-offs
+## 1. Common Trade-offs
 
 ### i. Abstraction - Figuration
 A highly figurative visual describes the phenomenon using physical representations of the phenomena, such as photographs or drawings. As the representations become less real and more conceptual, the emphasis shifts from figuration to abstraction. 
@@ -34,7 +33,7 @@ First there are elements of geography showing us the various rivers in towns alo
 ### vi. Novelty - Redundancy
 Redundancy is the tendency of a graphic to tell the same story in many different ways, while, novelty is the act of describing each phenomena in the graphic in only one way. 
 
-## 1.2 Radar Plot
+## 2. Radar Plot
 
 ![Visulization Wheel for artists and engineers](https://github.com/sumitkant/UoM_C2_Applied_Plotting_Charting_DataRep/blob/master/Week%201/VizWheel.PNG)
 
