@@ -28,6 +28,7 @@ For example, the graph below describes Napoleon's march into Russia in 1812. The
 
 First there are elements of geography showing us the various rivers in towns along the way. The width of the tan upper bar represents the size of Napoleon's army, and you can see it shrinks from the beginning of the campaign from 422,000 to only 100,000 once the French reach Moscow. The lower black bar shows Napoleon's retreat from Russia, and there are various points along it which are mapped to dates and temperatures in Celsius. We see the bar thins dramatically as the army shrinks in size. So, the five variables are location, direction, temperature, army size and dates. 
 
-
+### 6. Novelty - Redundancy
+Redundancy is the tendency of a graphic to tell the same story in many different ways, while, novelty is the act of describing each phenomena in the graphic in only one way. 
 
 
