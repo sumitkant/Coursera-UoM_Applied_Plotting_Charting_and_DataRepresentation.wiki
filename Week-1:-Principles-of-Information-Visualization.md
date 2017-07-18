@@ -31,4 +31,5 @@ First there are elements of geography showing us the various rivers in towns alo
 ### 6. Novelty - Redundancy
 Redundancy is the tendency of a graphic to tell the same story in many different ways, while, novelty is the act of describing each phenomena in the graphic in only one way. 
 
+![Visulization Wheel for artists and engineers](https://github.com/sumitkant/UoM_C2_Applied_Plotting_Charting_DataRep/blob/master/Week%201/VizWheel.PNG)
 
