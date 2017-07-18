@@ -31,5 +31,8 @@ First there are elements of geography showing us the various rivers in towns alo
 ### 6. Novelty - Redundancy
 Redundancy is the tendency of a graphic to tell the same story in many different ways, while, novelty is the act of describing each phenomena in the graphic in only one way. 
 
+## Radar Plot
+
 ![Visulization Wheel for artists and engineers](https://github.com/sumitkant/UoM_C2_Applied_Plotting_Charting_DataRep/blob/master/Week%201/VizWheel.PNG)
 
+On the left hand side you see there is more emphasis towards complex visuals. Those which are dense, multidimensional and have high functionality. On the right, you see the visualization wheel. There are more elements of decoration, lightness, and figuration. Cairo suggests that the left wheel is more indicative of work being done by scientists and engineers, while the right wheel is more indicative of work being done by artists, graphic designers, and journalists. 
